@@ -7,7 +7,6 @@ interface HeroSectionProps {
 }
 
 const HERO_VIDEO_URL = '/videos/hero-barber.mp4';
-const HERO_POSTER_URL = '/images/hero-barber-3d.jpg';
 
 export function HeroSection({ settings }: HeroSectionProps) {
   const businessName = settings?.business_name ?? 'LEGACY VISION';
@@ -86,10 +85,9 @@ export function HeroSection({ settings }: HeroSectionProps) {
             }}
           />
 
-          <div className="relative h-full w-full overflow-hidden lg:[clip-path:polygon(10%_0,100%_0,100%_100%,10%_100%,0%_50%)]">
+          <div className="relative h-full w-full overflow-hidden bg-brand-carbon lg:[clip-path:polygon(10%_0,100%_0,100%_100%,10%_100%,0%_50%)]">
             <video
               src={HERO_VIDEO_URL}
-              poster={HERO_POSTER_URL}
               autoPlay
               loop
               muted
