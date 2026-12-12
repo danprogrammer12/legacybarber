@@ -23,7 +23,7 @@ export function Navbar({ settings }: NavbarProps) {
 
   return (
     <header className="sticky top-0 z-40 border-b border-brand-beige/80 bg-brand-warm/95 backdrop-blur-md">
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+      <div className="flex w-full items-center justify-between px-5 py-3.5 sm:px-8 lg:px-14 xl:px-20">
         <Link to="/" className="focus:outline-none" aria-label="Ir al inicio de LEGACY VISION">
           <BrandLogo
             variant="dark"

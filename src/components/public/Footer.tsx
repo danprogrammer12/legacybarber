@@ -25,7 +25,7 @@ export function Footer({ settings }: FooterProps) {
         <polyline points="16,4 22,18 32,52 42,18 48,4" stroke="currentColor" strokeWidth="1" />
       </svg>
 
-      <div className="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+      <div className="relative w-full px-5 py-12 sm:px-8 lg:px-14 xl:px-20">
         <div className="grid gap-10 md:grid-cols-12">
           <div className="flex flex-col items-start md:col-span-4">
             <BrandLogo

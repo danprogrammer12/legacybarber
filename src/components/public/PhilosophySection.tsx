@@ -4,7 +4,7 @@ const PHILOSOPHY_IMAGE_URL =
 export function PhilosophySection() {
   return (
     <section className="overflow-hidden border-y border-brand-beige/80 bg-[#FAF9F6]">
-      <div className="mx-auto grid max-w-[1440px] items-stretch lg:grid-cols-12">
+      <div className="grid w-full items-stretch lg:grid-cols-12">
         <div className="relative min-h-[280px] sm:min-h-[360px] lg:col-span-5">
           <img
             src={PHILOSOPHY_IMAGE_URL}

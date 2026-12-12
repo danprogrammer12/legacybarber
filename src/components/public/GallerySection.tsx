@@ -9,7 +9,7 @@ interface GallerySectionProps {
 export function GallerySection({ items, loading }: GallerySectionProps) {
   return (
     <section id="galeria" className="bg-brand-warm py-16 sm:py-24">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="w-full px-5 sm:px-8 lg:px-14 xl:px-20">
         <div className="mx-auto max-w-2xl text-center">
           <p className="text-xs font-semibold uppercase tracking-[0.26em] text-brand-sandAccent">
             Portafolio

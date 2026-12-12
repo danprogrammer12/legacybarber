@@ -6,33 +6,28 @@ interface HeroSectionProps {
   settings?: BusinessSettings | null;
 }
 
-const HERO_IMAGE_URL =
-  'https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1600&q=85';
+const HERO_IMAGE_URL = '/images/hero-barber-3d.jpg';
 
 export function HeroSection({ settings }: HeroSectionProps) {
   const businessName = settings?.business_name ?? 'LEGACY VISION';
 
   return (
-    <section
-      id="inicio"
-      className="relative overflow-hidden bg-[#F4F0E9]"
-    >
-      {/* Fondo diagonal decorativo en escritorio */}
-      <div className="relative mx-auto max-w-[1440px] lg:grid lg:min-h-[600px] lg:grid-cols-12">
-        {/* Columna izquierda: tipografía y CTAs */}
-        <div className="relative z-10 flex flex-col justify-center px-5 py-12 sm:px-8 md:py-16 lg:col-span-6 lg:py-20 lg:pl-16 lg:pr-8 xl:pl-24">
+    <section id="inicio" className="relative w-full overflow-hidden bg-[#F4F0E9]">
+      <div className="relative grid w-full lg:min-h-[640px] lg:grid-cols-12">
+        {/* Columna izquierda: tipografía y CTAs aprovechando el ancho completo */}
+        <div className="relative z-10 flex flex-col justify-center px-5 py-12 sm:px-8 md:py-16 lg:col-span-5 lg:py-20 lg:pl-14 lg:pr-6 xl:pl-20">
           <p className="text-[11px] font-semibold uppercase tracking-[0.34em] text-brand-sandAccent">
             {businessName}
           </p>
 
-          <h1 className="mt-4 font-serif text-[2.55rem] font-semibold leading-[1.06] tracking-tight text-brand-carbon sm:text-5xl lg:text-[3.5rem]">
+          <h1 className="mt-4 font-serif text-[2.6rem] font-semibold leading-[1.05] tracking-tight text-brand-carbon sm:text-5xl xl:text-[3.85rem]">
             Barbería Premium
             <span className="mt-1 block italic font-medium text-[#8C6F4E]">
               a Domicilio
             </span>
           </h1>
 
-          <p className="mt-5 max-w-md text-base leading-relaxed text-brand-charcoal/90 sm:text-[17px]">
+          <p className="mt-5 max-w-lg text-base leading-relaxed text-brand-charcoal/90 sm:text-lg">
             Llevamos precisión, estilo y exclusividad hasta donde estés.
           </p>
 
@@ -52,7 +47,7 @@ export function HeroSection({ settings }: HeroSectionProps) {
             </a>
           </div>
 
-          <div className="mt-11 grid max-w-md grid-cols-3 gap-4 border-t border-brand-sand/40 pt-7">
+          <div className="mt-11 grid max-w-lg grid-cols-3 gap-4 border-t border-brand-sand/40 pt-7">
             <div className="flex items-center gap-2.5">
               <Home className="h-5 w-5 shrink-0 stroke-[1.6] text-[#8C6F4E]" />
               <span className="text-xs font-medium leading-tight text-brand-charcoal">
@@ -79,26 +74,24 @@ export function HeroSection({ settings }: HeroSectionProps) {
           </div>
         </div>
 
-        {/* Columna derecha: retrato full-bleed con corte geométrico diagonal fiel al mockup */}
-        <div className="relative min-h-[340px] sm:min-h-[420px] lg:col-span-6 lg:min-h-full">
-          {/* Cinta arena diagonal decorativa */}
+        {/* Columna derecha: escena 3D de barbero motilando de borde a borde */}
+        <div className="group relative min-h-[380px] sm:min-h-[460px] lg:col-span-7 lg:min-h-full">
+          {/* Cinta diagonal arena */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-y-0 -left-10 z-10 hidden w-28 bg-[#DFD2BE] lg:block"
+            className="pointer-events-none absolute inset-y-0 -left-9 z-10 hidden w-28 bg-[#DFD2BE] lg:block"
             style={{
               clipPath: 'polygon(52% 0, 100% 0, 48% 50%, 100% 100%, 52% 100%, 0 50%)',
             }}
           />
 
-          <div
-            className="relative h-full w-full overflow-hidden lg:[clip-path:polygon(13%_0,100%_0,100%_100%,13%_100%,0%_50%)]"
-          >
+          <div className="relative h-full w-full overflow-hidden lg:[clip-path:polygon(10%_0,100%_0,100%_100%,10%_100%,0%_50%)]">
             <img
               src={HERO_IMAGE_URL}
-              alt="Corte masculino de precisión — LEGACY VISION Barbería Premium a Domicilio"
-              className="h-full w-full object-cover object-center"
+              alt="Barbero profesional realizando un corte de precisión en estilo 3D — LEGACY VISION"
+              className="h-full w-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.03]"
             />
-            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-brand-carbon/20 via-transparent to-transparent" />
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-tr from-brand-carbon/15 via-transparent to-brand-sand/10" />
           </div>
         </div>
       </div>

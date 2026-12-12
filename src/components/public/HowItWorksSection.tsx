@@ -40,7 +40,7 @@ export function HowItWorksSection() {
         }}
       />
 
-      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="relative w-full px-5 sm:px-8 lg:px-14 xl:px-20">
         <div className="grid items-center gap-10 lg:grid-cols-12">
           <div className="lg:col-span-3">
             <h2 className="font-serif text-2xl font-semibold leading-snug text-brand-warm sm:text-3xl">

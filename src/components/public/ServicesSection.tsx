@@ -25,7 +25,7 @@ function formatPriceShort(amount: number): string {
 export function ServicesSection({ services, loading, error }: ServicesSectionProps) {
   return (
     <section id="servicios" className="bg-[#FAF9F6] py-16 sm:py-24">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="w-full px-5 sm:px-8 lg:px-14 xl:px-20">
         <div className="mx-auto max-w-2xl text-center">
           <p className="text-[11px] font-semibold uppercase tracking-[0.3em] text-brand-sandAccent">
             Servicios

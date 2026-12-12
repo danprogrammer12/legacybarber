@@ -20,7 +20,7 @@ export function ContactSection({ settings }: ContactSectionProps) {
 
   return (
     <section id="contacto" className="bg-gradient-to-r from-[#ECE4D9] via-[#E5DACB] to-[#DDD0BC]">
-      <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-12 lg:px-8">
+      <div className="w-full px-5 py-10 sm:px-8 sm:py-12 lg:px-14 xl:px-20">
         <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
           <div>
             <h2 className="font-serif text-2xl font-semibold text-brand-carbon sm:text-3xl">

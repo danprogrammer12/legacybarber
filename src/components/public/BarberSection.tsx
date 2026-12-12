@@ -9,7 +9,7 @@ interface BarberSectionProps {
 export function BarberSection({ barbers, loading }: BarberSectionProps) {
   return (
     <section id="barbero" className="border-y border-brand-beige/70 bg-white py-16 sm:py-24">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="w-full px-5 sm:px-8 lg:px-14 xl:px-20">
         <div className="mx-auto max-w-2xl text-center">
           <p className="text-xs font-semibold uppercase tracking-[0.26em] text-brand-sandAccent">
             Profesional

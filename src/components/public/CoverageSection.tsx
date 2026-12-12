@@ -14,7 +14,7 @@ export function CoverageSection({ zones, loading }: CoverageSectionProps) {
 
   return (
     <section className="overflow-hidden border-y border-brand-beige/70 bg-white">
-      <div className="mx-auto grid max-w-[1440px] items-stretch lg:grid-cols-12">
+      <div className="grid w-full items-stretch lg:grid-cols-12">
         <div className="relative min-h-[260px] sm:min-h-[340px] lg:col-span-5">
           <img
             src={COVERAGE_IMAGE_URL}
