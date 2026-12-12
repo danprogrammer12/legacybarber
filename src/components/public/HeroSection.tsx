@@ -6,7 +6,8 @@ interface HeroSectionProps {
   settings?: BusinessSettings | null;
 }
 
-const HERO_IMAGE_URL = '/images/hero-barber-3d.jpg';
+const HERO_VIDEO_URL = '/videos/hero-barber.mp4';
+const HERO_POSTER_URL = '/images/hero-barber-3d.jpg';
 
 export function HeroSection({ settings }: HeroSectionProps) {
   const businessName = settings?.business_name ?? 'LEGACY VISION';
@@ -74,7 +75,7 @@ export function HeroSection({ settings }: HeroSectionProps) {
           </div>
         </div>
 
-        {/* Columna derecha: escena 3D de barbero motilando de borde a borde */}
+        {/* Columna derecha: video en bucle de barbero motilando de borde a borde */}
         <div className="group relative min-h-[380px] sm:min-h-[460px] lg:col-span-7 lg:min-h-full">
           {/* Cinta diagonal arena */}
           <div
@@ -86,12 +87,18 @@ export function HeroSection({ settings }: HeroSectionProps) {
           />
 
           <div className="relative h-full w-full overflow-hidden lg:[clip-path:polygon(10%_0,100%_0,100%_100%,10%_100%,0%_50%)]">
-            <img
-              src={HERO_IMAGE_URL}
-              alt="Barbero profesional realizando un corte de precisión en estilo 3D — LEGACY VISION"
-              className="h-full w-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+            <video
+              src={HERO_VIDEO_URL}
+              poster={HERO_POSTER_URL}
+              autoPlay
+              loop
+              muted
+              playsInline
+              preload="auto"
+              aria-label="Barbero profesional realizando un corte de precisión — LEGACY VISION"
+              className="h-full w-full object-cover object-center"
             />
-            <div className="pointer-events-none absolute inset-0 bg-gradient-to-tr from-brand-carbon/15 via-transparent to-brand-sand/10" />
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-tr from-brand-carbon/20 via-transparent to-brand-sand/10" />
           </div>
         </div>
       </div>
