@@ -1,0 +1,23 @@
+# Dependencias
+node_modules/
+.pnpm-store/
+
+# Compilación
+dist/
+dist-ssr/
+*.local
+
+# Variables de entorno (nunca subir credenciales)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs y temporales
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+coverage/
+.vercel/

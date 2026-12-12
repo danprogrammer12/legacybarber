@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-warm: #faf9f6;
+    --color-sand: #d8c6aa;
+    --color-beige: #eae2d6;
+    --color-silver: #a7a9ac;
+    --color-charcoal: #333333;
+    --color-carbon: #171717;
+  }
+
+  html {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #faf9f6;
+    color: #171717;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+@layer components {
+  .lv-card {
+    @apply rounded-2xl border border-brand-beige bg-white shadow-card transition-all duration-200;
+  }
+
+  .lv-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand-carbon px-6 py-3 text-sm font-medium text-brand-warm transition-all duration-200 hover:bg-brand-charcoal focus:outline-none focus:ring-2 focus:ring-brand-sand focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .lv-btn-sand {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand-sandAccent px-6 py-3 text-sm font-medium text-brand-warm transition-all duration-200 hover:bg-brand-sandDark focus:outline-none focus:ring-2 focus:ring-brand-sand focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .lv-btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-brand-charcoal/25 bg-transparent px-6 py-3 text-sm font-medium text-brand-carbon transition-all duration-200 hover:border-brand-carbon hover:bg-brand-beige/40 focus:outline-none focus:ring-2 focus:ring-brand-sand focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .lv-input {
+    @apply w-full rounded-xl border border-brand-beige bg-brand-warm/60 px-3.5 py-2.5 text-sm text-brand-carbon placeholder:text-brand-silver transition-colors focus:border-brand-sandDark focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-sand/30;
+  }
+
+  .lv-label {
+    @apply mb-1.5 block text-xs font-semibold uppercase tracking-wider text-brand-charcoal;
+  }
+}
